@@ -80,6 +80,12 @@ The projects are modularized to facilitate easy updates:
 
 ---
 
+## 🎓 My Final Grade for Reference
+
+<p align="center">
+  <img src="assets/grade.png" alt="Final Grade" width="500" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"/>
+</p>
+
 ## 🙌 Acknowledgements
 
 This repository builds upon the excellent architectural foundation of [**2023_NTU_EE7401_Cheat_Sheet**](https://github.com/JiangpengLI86/2023_NTU_EE7401_Cheat_Sheet). 
